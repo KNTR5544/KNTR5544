@@ -9,7 +9,7 @@ I build AI products end to end: from finding the problem and talking to users, t
 
 ## 🚀 What I'm building
 
-- **[Innozight](https://innozight.com)** — AI platform for learning and running innovation projects: Design Thinking, project workspace with a project-aware AI coach, simulated user interviews, pitch practice, courses, community and instructor tools. 345 active accounts (Nov 2026).
+- **[Innozight](https://innozight.com)** — AI platform for learning and running innovation projects: Design Thinking, project workspace with a project-aware AI coach, simulated user interviews, pitch practice, courses, community and instructor tools. 521 registered users and 265 projects (Dec 2026), used in SCB Kla Mai Fai Roo Year 21, NECTEC innovation training and Thailand AI Extreme Hack 2026.
   `Next.js 16` `React 19` `FastAPI` `PostgreSQL` `Redis` `Docker` `RAG`
 - **DooDurian** — AI service and LINE chatbot that helps durian farmers screen leaf symptoms and disease risk from photos, with weather, location and price data. 2nd runner-up, AI for Thai Service Onboarding 2026; Gold Medal, Japan Design, Idea and Invention Expo 2024.
   `Computer Vision` `LINE Messaging API` `Python`
@@ -29,4 +29,4 @@ I build AI products end to end: from finding the problem and talking to users, t
 
 ## 📫 Contact
 
-🌐 [tharid.in.th](https://tharid.in.th) · ✉️ kwannam5544@gmail.com · 💼 [Fastwork @innovationsolve](https://fastwork.com/user/innovationsolve)
+🌐 [tharid.in.th](https://tharid.in.th) · ✉️ kwannam5544@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/tharid-chaisongkram-b75b82342) · 🧑‍💻 [Fastwork @innovationsolve](https://fastwork.com/user/innovationsolve)
